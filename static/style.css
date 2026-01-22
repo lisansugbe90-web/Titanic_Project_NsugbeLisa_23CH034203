@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+.container { max-width: 600px; margin: 50px auto; padding: 30px; background: rgba(255,255,255,0.1); border-radius: 15px; }
+h1 { text-align: center; color: #ffd700; }
+.btn { background: #ff6b6b; border: none; padding: 12px 30px; border-radius: 25px; color: white; font-size: 16px; cursor: pointer; }
+.btn:hover { background: #ff5252; }
