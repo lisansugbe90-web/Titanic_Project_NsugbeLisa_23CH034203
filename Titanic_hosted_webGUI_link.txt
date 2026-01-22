@@ -1,0 +1,6 @@
+Name: Nsugbe Lisa
+Matric Number: 23CH034203
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://titanic-project-nsugbelisa-23ch034203.onrender.com
+GitHub repository link: https://github.com/lisansugbe90-web/Titanic_Project_NsugbeLisa_23CH034203
